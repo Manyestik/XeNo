@@ -1,5 +1,5 @@
 # XeNo
-A Machine Programming Language. New, Modern, Easy And OpenSource. at the same time an High level and low level programing language. and a hdl. has what, when , set , use , reset etc. methods for timing
+A Machine Programming Language. New, Modern, Easy And OpenSource. at the same time an High level and low level programing language. and a hdl. its has; what, when , set , use , reset etc. methods for timing
 its called high-low leveled cpu x hardware programing language(i guess).
 
 syntax is looks like lua.
