@@ -8,8 +8,6 @@ XIP: XeNo Interpreter
 
 Sphere : XeNo Virtual Enviriment / Virtual Machine
 
-Repl : Xeno Compiler And Debugger
-
 file formats are '.xe' , 'no' , '.xce';
 
 .xe : Editible Xeno File. not compiled and working in Sphere
@@ -17,3 +15,5 @@ file formats are '.xe' , 'no' , '.xce';
 .no : Compiled HDL file. You Can run this file for debugging in Sphere and you dont need to use sphere if you have a hardware.
 
 .xce : Complied Xeno file. you can use it in Sphere. but olso you dont need to use Sphere. you cant edit this file. but you can debug it with repl
+
+.xip : Xeno packet file. you cant debug or run this file.
